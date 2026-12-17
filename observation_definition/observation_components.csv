@@ -1,0 +1,10 @@
+observation_slug,code_system,code_value,code_display,permitted_data_type,unit_system,unit_code,unit_display,age_min,age_max,age_op,gender,range_display,range_min,range_max
+"complete-blood-count","http://loinc.org","LP32067-8","Hemoglobin","quantity","http://unitsofmeasure.org","g/dL","gram per deciliter","12","18","years","male","Low","","12.00"
+"complete-blood-count","http://loinc.org","LP32067-8","Hemoglobin","quantity","http://unitsofmeasure.org","g/dL","gram per deciliter","12","18","years","male","Normal","12.00","16.00"
+"complete-blood-count","http://loinc.org","LP32067-8","Hemoglobin","quantity","http://unitsofmeasure.org","g/dL","gram per deciliter","12","18","years","male","High","16.00",""
+"complete-blood-count","http://loinc.org","LP32067-8","Hemoglobin","quantity","http://unitsofmeasure.org","g/dL","gram per deciliter","12","18","years","female","Low","","14.00"
+"complete-blood-count","http://loinc.org","LP32067-8","Hemoglobin","quantity","http://unitsofmeasure.org","g/dL","gram per deciliter","12","18","years","female","Normal","14.00","18.00"
+"complete-blood-count","http://loinc.org","LP32067-8","Hemoglobin","quantity","http://unitsofmeasure.org","g/dL","gram per deciliter","12","18","years","female","High","18.00",""
+"complete-blood-count","http://loinc.org","LP15101-6","Hematocrit","quantity","http://unitsofmeasure.org","%","percent","","","","","Low","","36.00"
+"complete-blood-count","http://loinc.org","LP15101-6","Hematocrit","quantity","http://unitsofmeasure.org","%","percent","","","","","Normal","36.00","48.00"
+"complete-blood-count","http://loinc.org","LP15101-6","Hematocrit","quantity","http://unitsofmeasure.org","%","percent","","","","","High","48.00",""

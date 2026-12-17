@@ -1,0 +1,8 @@
+{
+  "datasets": {
+    "product-knowledge": "product_knowledge",
+    "specimen-definition": "specimen_definition",
+    "observation-definition": "observation_definition",
+    "activity-definition": "activity_definition"
+  }
+}

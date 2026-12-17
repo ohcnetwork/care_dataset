@@ -1,0 +1,3 @@
+resourceCategory,slug,name,productType,codeDisplay,codeValue,baseUnitDisplay,dosageFormDisplay,dosageFormCode,routeCode,routeDisplay,alternateIdentifier,alternateNameType,alternateNameValue
+Medication,isoflurane-inh,Isoflurane inhalation,Medication,Product containing precisely isoflurane 999 milligram/1 milliliter conventional release solution for inhalation,784978007,milligram per milliliter, solution for inhalation,420641004,447694001,Respiratory tract route,,,
+Medication,ketamine-inj,Ketamine Injection 10 mg/ml,Medication,,781952002,milligram per milliliter,Solution for injection ,385219001,"47625008, 78421000","Intravenous route, Intramuscular route",,,
